@@ -605,6 +605,31 @@
           "data/*"
         ]
       }
+    },
+    {
+      "name": "Fallen Imperium",
+      "categories": [
+        "strategy"
+      ],
+      "status": "playable",
+      "assets": "free",
+      "upstream": "https://github.com/Warchem/fallen_imperium/releases",
+      "image": "",
+      "notes": "An unofficial fan-made Twilight Imperium 4th Edition against 2-7 computer opponents (or hot-seat): the base game and Prophecy of Kings, with Codex, Thunder's Edge, Discordant Stars and fan modules you switch on, every faction, the Twilight's Fall campaign, a 20-league Career, comms-codec negotiations, fog of war and five tilesets. 0.90.0 is the final Miyoo build; later versions are Windows and Steam Deck only. About 89 MB. Your profile, settings and autosave are kept on update. Not affiliated with Fantasy Flight Games. Report bugs to the project's GitHub.",
+      "porter": [
+        "Warchem"
+      ],
+      "recipe": {
+        "url": "https://github.com/Warchem/fallen_imperium/releases/download/0.90.0/TI4-Miyoo-0.90.0.zip",
+        "appDir": "TwilightImperium",
+        "keep": [
+          "profile.cfg",
+          "settings.cfg",
+          "savegame.ti4",
+          "nosound",
+          "My Music/*"
+        ]
+      }
     }
   ]
 }
