@@ -630,6 +630,29 @@
           "My Music/*"
         ]
       }
+    },
+    {
+      "name": "Minicraft+",
+      "categories": [
+        "sandbox",
+        "rpg"
+      ],
+      "status": "playable",
+      "assets": "free",
+      "upstream": "https://github.com/nodigit/Minicraft-Miyoo-Mini/releases",
+      "image": "https://raw.githubusercontent.com/nodigit/Minicraft-Miyoo-Mini/main/screenshots/MINICRAFT%2B_002.png",
+      "notes": "Notch's Ludum Dare 22 game Minicraft with the community Minicraft+ upgrades (MinicraftPlus team), rebuilt for the Miyoo Mini: saved worlds with custom seeds, quests, dungeons and ruins, lots of mobs and items, crafting stations and beds. Everything is included, no game files needed. Installs to Games > Ports > Adventure (run '~Import ports' if it's missing); your worlds and settings are kept on update. Report bugs to the port's GitHub.",
+      "porter": [
+        "nodigit"
+      ],
+      "recipe": {
+        "keep": [
+          "world-slot-*.dat",
+          "settings-v*.dat",
+          "last-world.dat",
+          "handoff-resume.dat"
+        ]
+      }
     }
   ]
 }
